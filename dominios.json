@@ -1,0 +1,22 @@
+{
+ "issued": 1797790888,
+ "domains": {
+  "dontorrent": [
+   "https://dontorrent.bargains",
+   "https://dontorrent.meme",
+   "https://dontorrent.moi",
+   "https://dontorrent.soccer"
+  ],
+  "elitetorrent": [
+   "https://www.elitetorrent.wf",
+   "https://elitetorrent.wf"
+  ],
+  "divxtotal": [
+   "https://divxtotal.foo"
+  ],
+  "grantorrent": [
+   "https://grantorrent.foo"
+  ]
+ },
+ "signature": "d26675828e82e7e522973cd0fb3e92676595fb642093cae6e219b519ed87a653b88cf5c403695e866cf5dcc444491d9124e631b4e0112029f6d11feb159a930a"
+}
