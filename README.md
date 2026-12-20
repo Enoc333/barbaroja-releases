@@ -6,7 +6,7 @@ Programa gratis para descargar películas, series y música (por torrent y Souls
 
 Pulsa el de tu sistema:
 
-- **[⬇ Windows](https://github.com/Enoc333/barbaroja-releases/releases/download/v1.9.14/BarbaRoja-Setup-1.9.14.exe)** · `BarbaRoja-Setup-1.9.14.exe` · Windows 10 u 11
+- **[⬇ Windows](https://github.com/Enoc333/barbaroja-releases/releases/download/v1.9.15/BarbaRoja-Setup-1.9.15.exe)** · `BarbaRoja-Setup-1.9.15.exe` · Windows 10 u 11
 - **[⬇ Mac](https://github.com/Enoc333/barbaroja-releases/releases/download/mac-v1.9.14/BarbaRoja-1.9.14-mac.zip)** · `BarbaRoja-1.9.14-mac.zip` · macOS 14 o posterior con chip de Apple (M1, M2…), o macOS 15 o posterior con Intel
 - **[⬇ Linux](https://github.com/Enoc333/barbaroja-releases/releases/download/linux-v1.9.14/BarbaRoja-1.9.14-linux.tar.gz)** · `BarbaRoja-1.9.14-linux.tar.gz` · Ubuntu, Linux Mint, Debian, Fedora, Arch o similar, de 64 bits
 
@@ -14,7 +14,7 @@ Pulsa el de tu sistema:
 
 ### Windows
 
-1. Descarga BarbaRoja-Setup-1.9.14.exe y haz doble clic en él.
+1. Descarga BarbaRoja-Setup-1.9.15.exe y haz doble clic en él.
 2. Si sale «Windows protegió su PC», pulsa «Más información» y después «Ejecutar de todas formas». Es normal: sale porque el programa no tiene un certificado de pago de Microsoft.
 3. Pulsa «Siguiente», «Instalar» y «Finalizar» (las opciones se pueden dejar como vienen).
 4. Cuando el Firewall de Windows pregunte, marca las dos casillas (redes privadas y públicas) y pulsa «Permitir». Si no, las descargas pueden no empezar.
