@@ -7,7 +7,7 @@ Programa gratis para descargar películas, series y música (por torrent y Souls
 Pulsa el de tu sistema:
 
 - **[⬇ Windows](https://github.com/Enoc333/barbaroja-releases/releases/download/v1.9.15/BarbaRoja-Setup-1.9.15.exe)** · `BarbaRoja-Setup-1.9.15.exe` · Windows 10 u 11
-- **[⬇ Mac](https://github.com/Enoc333/barbaroja-releases/releases/download/mac-v1.9.14/BarbaRoja-1.9.14-mac.zip)** · `BarbaRoja-1.9.14-mac.zip` · macOS 14 o posterior con chip de Apple (M1, M2…), o macOS 15 o posterior con Intel
+- **[⬇ Mac](https://github.com/Enoc333/barbaroja-releases/releases/download/mac-v1.9.15/BarbaRoja-1.9.15-mac.zip)** · `BarbaRoja-1.9.15-mac.zip` · macOS 14 o posterior con chip de Apple (M1, M2…), o macOS 15 o posterior con Intel
 - **[⬇ Linux](https://github.com/Enoc333/barbaroja-releases/releases/download/linux-v1.9.15/BarbaRoja-1.9.15-linux.tar.gz)** · `BarbaRoja-1.9.15-linux.tar.gz` · Ubuntu, Linux Mint, Debian, Fedora, Arch o similar, de 64 bits
 
 ## Instalar
@@ -21,12 +21,12 @@ Pulsa el de tu sistema:
 
 ### Mac
 
-1. Descarga BarbaRoja-1.9.14-mac.zip y haz doble clic para descomprimirlo.
+1. Descarga BarbaRoja-1.9.15-mac.zip y haz doble clic para descomprimirlo.
 2. Arrastra BarbaRoja a Aplicaciones y ábrela desde ahí.
 3. Saldrá «Apple no ha podido verificar…»: pulsa «Aceptar» (no la mandes a la papelera).
 4. Ve a Ajustes del Sistema → Privacidad y seguridad, baja hasta Seguridad, pulsa «Abrir igualmente» y pon tu contraseña. Solo hace falta la primera vez.
 
-[Manual de instalación paso a paso](https://github.com/Enoc333/barbaroja-releases/releases/download/mac-v1.9.14/Manual-de-instalacion-Mac.html) (se descarga; ábrelo con doble clic).
+[Manual de instalación paso a paso](https://github.com/Enoc333/barbaroja-releases/releases/download/mac-v1.9.15/Manual-de-instalacion-Mac.html) (se descarga; ábrelo con doble clic).
 
 ### Linux
 
